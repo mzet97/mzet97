@@ -1,164 +1,70 @@
-# MATHEUS ZEITUNE
+# Matheus Zeitune
 
-**Senior Software Engineer | .NET/C# | React/TypeScript**
+**Engenheiro de software sênior · .NET e React · Rust e sistemas distribuídos · AppSec e DevSecOps**
 
-Rio de Janeiro, RJ | [LinkedIn](https://www.linkedin.com/in/matheus-zeitune) | [GitHub](https://github.com/mzet97)
+[Português](README.md) · [English](README.en.md) · [עברית](README.he.md)
 
-## RESUMO PROFISSIONAL
+Rio de Janeiro, RJ · [LinkedIn](https://www.linkedin.com/in/matheus-zeitune) · [GitHub](https://github.com/mzet97) · [Página pessoal](https://mzet97.github.io/mzet97/) ([EN](https://mzet97.github.io/mzet97/en/) · [HE](https://mzet97.github.io/mzet97/he/))
 
-Engenheiro de Software Sênior com mais de 7 anos de experiência em sistemas corporativos nos setores financeiro, governamental, esportivo e ambiental, com atuação em Arquitetura de Software. Projetou e implementou a arquitetura de microsserviços e Micro Frontends do ERP FlaFutManager, além de atuar com modernização de legados, serverless, integrações assíncronas, APIs e bancos de dados relacionais. Trabalha com C#/.NET, React/TypeScript, AWS e Azure, combinando segurança, observabilidade, qualidade e automação de entregas. Cursa pós-graduação em Arquitetura de Software Distribuído na PUC Minas e desenvolve pesquisa de mestrado em sistemas distribuídos e orquestração de LLMs com DDS.
+Mais de 7 anos em sistemas corporativos nos setores financeiro, governamental, esportivo e ambiental. Atuo em .NET/C# e React/TypeScript, mantenho bibliotecas Rust para sistemas distribuídos e aplico segurança de aplicações no CI/CD.
 
-## COMPETÊNCIAS TÉCNICAS
+## Trilhas
 
-### Linguagens e frameworks
-- C#
-- .NET 6/8
-- ASP.NET Core
-- React
-- TypeScript
-- JavaScript
-- Java
-- Angular
-- Next.js
-- Rust (conhecimento complementar)
+| Trilha | Foco | Principais tecnologias |
+| --- | --- | --- |
+| **.NET e React** | APIs REST e OData, microsserviços, microfrontends, serverless | C#, .NET 8, ASP.NET Core, EF Core, React, TypeScript |
+| **Rust e sistemas distribuídos** | Bindings e middleware DDS, mensageria, orquestração de agentes de IA | Rust, Tokio, Axum, SQLx, DDS, FFI |
+| **AppSec e DevSecOps** | Correção de vulnerabilidades, autenticação e autorização, segurança em pipeline | OWASP Top 10, OAuth 2.0/OIDC, RBAC, SAST, SCA |
 
-### Backend
-- Web APIs
-- APIs REST
-- OData v4
-- Entity Framework Core
-- Dapper
-- LINQ
-- Serviços em segundo plano
-- Testes com xUnit
+## Projetos em destaque
 
-### Frontend
-- React
-- TypeScript
-- Vite
-- MUI X/DataGrid
-- React Hook Form
-- Next.js
-- Angular
+| Projeto | Descrição | Links |
+| --- | --- | --- |
+| **Cyclone DDS para Rust** | Bindings que conectam aplicações Rust ao Eclipse Cyclone DDS, com QoS, operações assíncronas e geração de código a partir de IDL. Mais de 89 mil downloads no crates.io. | [crates.io](https://crates.io/crates/cyclonedds) · [código](https://github.com/mzet97/cyclonedds-rust) |
+| **Nexus Service** | Plataforma de gestão de serviços em campo: orçamento no portal, agenda da equipe e registro do serviço pelo celular. | [aplicação](https://nexus-service-owd2wt6pnq-uc.a.run.app/) · [código](https://github.com/mzet97/nexus-service) |
+| **DDS-LLM Orchestrator** | Pesquisa de mestrado na UERJ: orquestrador em Rust que distribui tarefas entre agentes de IA sobre DDS e retoma a execução após falhas. | [código](https://github.com/mzet97/DDS-LLM-Orchestrator) |
+| **Atlas Commerce** | E-commerce com microsserviços por domínio, CQRS, outbox, saga de checkout e assistente LangGraph. | [código](https://github.com/mzet97/Atlas_Commerce) |
+| **e-Estoque** | API de estoque e vendas migrada de .NET 8 para Rust, com contrato OpenAPI testado contra a implementação. | [código](https://github.com/mzet97/e-Estoque-Rust) |
+| **EChamado** | Sistema de chamados com SSO/OIDC, Clean Architecture e busca em linguagem natural. | [código](https://github.com/mzet97/e-chamado) |
 
-### Arquitetura e integração
-- Microsserviços
-- Serverless
-- SQS
-- SNS
-- RabbitMQ
-- Ocelot API Gateway
-- Redis
-- DDD
-- Clean Architecture
+## Experiência profissional
 
-### Bancos de dados
-- SQL Server
-- Azure SQL
-- PostgreSQL/Amazon RDS
+- **V8.TECH · Banco BMG** — Full Stack Sênior — mai/2026 a out/2026 — corrigi mais de 200 vulnerabilidades em aplicações Java de crédito consignado e participei da migração de dois microsserviços de Java para .NET.
+- **ACT Digital · BTG Pactual** — Full Stack Sênior — set/2025 a abr/2026 — mais de 20 funções AWS Lambda em .NET numa plataforma com 52+ funções e três APIs, com SQS, SNS e PostgreSQL.
+- **Clube de Regatas do Flamengo** — Full Stack Sênior e Team Leader — mai/2024 a set/2025 — liderei a migração do ERP para microsserviços em .NET 8, com microfrontends em React, RabbitMQ e Redis.
+- **First Decision · Ministério Público de Santa Catarina** — Full Stack Pleno — out/2023 a abr/2024 — .NET 8, Next.js, Dapper e SQL Server, com 85% de cobertura nas funcionalidades críticas.
+- **Meta · Ministério da Justiça e Segurança Pública** — Full Stack Pleno — set/2022 a set/2023 — migração de .NET Framework 4.6 para .NET 6 e suporte a Docker para AKS.
+- **Brilliant Machine · INEA/RJ** — Full Stack Pleno — mar/2022 a jun/2022 — sistemas .NET e Angular para licenciamento e auditoria ambiental.
+- **MTSLAB** — .NET MVC Júnior — mar/2019 a out/2021 — ERP de medicina ocupacional.
+- **Marlin** — estágio em backend — set/2020 a set/2021 — e-commerce com ASP.NET Web API, EF e SQL Server.
 
-### Cloud e DevOps
-- AWS Lambda
-- SQS
-- SNS
-- RDS
-- Azure
-- Docker
-- Kubernetes/AKS
-- GitHub Actions
-- Azure DevOps
+## Competências
 
-### Segurança
-- Correção de vulnerabilidades
-- OWASP Top 10
-- JWT
-- OIDC/OAuth2
-- Microsoft Entra ID
-- Análise estática de segurança
+- **Backend:** C#, .NET 8, ASP.NET Core, APIs REST, OData v4, Entity Framework Core, Dapper, Rust, Tokio, Axum, SQLx, Python, FastAPI.
+- **Frontend:** React, TypeScript, JavaScript, Next.js, Angular, Blazor, MUI, microfrontends.
+- **Dados e integração:** PostgreSQL, SQL Server, Redis, RabbitMQ, Kafka, Amazon SQS, Amazon SNS, DDD, CQRS, Clean Architecture.
+- **Cloud e entrega:** AWS Lambda, Azure, Docker, Kubernetes, GitHub Actions, Azure DevOps.
+- **Segurança:** OWASP Top 10, OAuth 2.0, OIDC, JWT, RBAC, SAST, SCA, SonarQube, cargo-audit, cargo-deny.
+- **Qualidade e observabilidade:** xUnit, Jest, Playwright, pytest, OpenTelemetry, Elastic Stack.
 
-### Observabilidade e qualidade
-- OpenTelemetry
-- Elastic Stack
-- Azure Monitor
-- xUnit
-- Jest
-- Playwright
-- SonarQube
-- Qodana
+## Formação
 
-## EXPERIÊNCIA PROFISSIONAL
+- **Mestrado em Ciências Computacionais** — UERJ — em andamento
+- **Pós-graduação em Engenharia de Software** — Descomplica — 2026
+- **Pós-graduação em Projetos de Cloud Computing** — Descomplica — em andamento
+- **Bacharelado em Engenharia da Computação** — UVA — em andamento
+- **Pós-graduação em Desenvolvimento de Aplicativos Móveis Multiplataforma** — Descomplica — 2023
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas** — UniCarioca — 2021
 
-### V8 TECH — Desenvolvedor Full Stack .NET/React (Sênior) | mai/2026–presente
-**Cliente:** Banco BMG — Crédito consignado
+## Idiomas
 
-- Analisa e corrige vulnerabilidades em aplicações Java legadas, contribuindo para a segurança, estabilidade e manutenibilidade dos sistemas.
-- Participa da migração de aplicações Java para uma arquitetura baseada em microsserviços .NET.
-- Colabora na modernização da plataforma e na separação de responsabilidades entre serviços, preservando a continuidade das soluções existentes.
+- Português — nativo
+- Inglês — básico (A2), com leitura de documentação técnica
 
-### ACT DIGITAL — Desenvolvedor Full Stack .NET/React (Sênior) | set/2025–abr/2026
-**Cliente:** BTG Pactual — Time Mastercard
+## Contato
 
-- Implementou e manteve componentes .NET em um ecossistema serverless composto por mais de 52 funções AWS Lambda e três APIs.
-- Desenvolveu integrações assíncronas com Amazon SQS e SNS e trabalhou com dados transacionais em PostgreSQL no Amazon RDS.
-- Criou testes unitários e de integração com xUnit, atendendo ao requisito mínimo de 85% de cobertura definido para o projeto.
-- Utilizou Amazon Q no desenvolvimento, na criação de testes, no refinamento de código e no apoio a troubleshooting.
+Aberto a oportunidades remotas em engenharia de software sênior.
 
-### CLUBE DE REGATAS DO FLAMENGO — Desenvolvedor Full Stack .NET/React (Pleno/Sênior) | mai/2024–set/2025
-
-- Desenvolveu funcionalidades do FlaFutManager, ERP esportivo em .NET 8 e React/TypeScript utilizado por aproximadamente 30 usuários internos.
-- Construiu e manteve APIs REST e OData v4 com Entity Framework Core 8 e SQL Server, incluindo consultas com filtros, ordenação e expansão de relacionamentos.
-- Implementou integrações assíncronas com RabbitMQ, cache distribuído com Redis e roteamento de APIs por meio do Ocelot.
-- Integrou Power BI Embedded para disponibilização de painéis analíticos dentro do sistema.
-- Criou uma funcionalidade com Azure AI Foundry para converter solicitações em linguagem natural em consultas OData exibidas no MUI X DataGrid.
-
-### FIRST DECISION — Desenvolvedor Full Stack .NET/Next.js (Pleno) | out/2023–abr/2024
-**Cliente:** Ministério Público de Santa Catarina
-
-- Desenvolveu sistemas corporativos com .NET, Next.js, APIs REST, Dapper e SQL Server para automação e gestão de processos institucionais.
-- Implementou testes automatizados com Jest, alcançando 85% de cobertura no escopo monitorado pelo projeto.
-- Utilizou Docker e pipelines do GitHub Actions para padronização de ambientes e automação de entregas.
-
-### META — Desenvolvedor Full Stack .NET/React (Pleno) | set/2022–set/2023
-**Cliente:** Ministério da Justiça e Segurança Pública
-
-- Manteve e modernizou o PGD, sistema de acompanhamento de trabalho por tarefas, realizando o porte da nova versão adquirida pela ANPD de ambiente on-premises para Azure.
-- Desenvolveu a funcionalidade de impressão de boletins de ocorrência no Sinesp Agente de Campo.
-- Contribuiu durante três meses para o projeto Pessoas Desaparecidas, trabalhando com Java e Angular.
-
-### BRILLIANT MACHINE — Desenvolvedor Full Stack .NET/Angular (Pleno) | mar/2022–jun/2022
-**Cliente:** Instituto Estadual do Ambiente do Rio de Janeiro (INEA)
-
-- Desenvolveu sistemas .NET e Angular para licenciamento ambiental, auditoria e automação de processos institucionais.
-- Implementou serviços em segundo plano para processamento assíncrono e interfaces com Angular e PrimeNG.
-
-### MTSLAB — Desenvolvedor .NET MVC (Júnior) | mar/2019–out/2021
-
-- Manteve e evoluiu um ERP de medicina ocupacional em .NET MVC, automatizando relatórios e formulários operacionais.
-- Prestou suporte aos usuários e auxiliou na administração dos servidores Windows da empresa.
-
-### MARLIN — Estágio em Desenvolvimento Backend .NET | set/2020–set/2021
-
-- Estágio realizado simultaneamente ao vínculo CLT na MTSLAB.
-- Desenvolveu funcionalidades do sistema Hcommerce com ASP.NET Web API 4.7, C#, Entity Framework 6 e SQL Server.
-- Contribuiu para modelagem UML e documentação do sistema em uma equipe Scrum que utilizava TFS.
-
-## PROJETO OPEN SOURCE E PESQUISA
-
-### Cyclone DDS para Rust
-- Repositório: https://github.com/mzet97/cyclonedds-rust
-- Desenvolve bindings seguros e idiomáticos em Rust para o Eclipse Cyclone DDS, incluindo entidades DDS, políticas de QoS, operações assíncronas e ferramentas de geração a partir de IDL.
-- A crate principal `cyclonedds` possui mais de 2 mil downloads no crates.io.
-
-## FORMAÇÃO ACADÊMICA
-
-- **Mestrado em Ciências Computacionais** — Universidade do Estado do Rio de Janeiro (UERJ) | 2024–2026, em andamento
-- **Bacharelado em Engenharia da Computação** — Universidade Veiga de Almeida (UVA) | 2025–2030, em andamento
-- **Pós-graduação em Arquitetura de Software Distribuído** — PUC Minas | em andamento
-- **Pós-graduação em Engenharia de Software** — Faculdade Descomplica | 2025–2026, em andamento
-- **Pós-graduação em Desenvolvimento de Aplicativos Móveis Multiplataforma** — Faculdade Descomplica | 2022–2023, concluída
-- **Tecnólogo em Análise e Desenvolvimento de Sistemas** — Centro Universitário UniCarioca | 2018–2021, concluído
-
-## IDIOMAS
-
-- Português nativo
-- Inglês básico (A2), com leitura de documentação técnica e aulas em andamento
+- E-mail: [matheus.zeitune.developer@outlook.com](mailto:matheus.zeitune.developer@outlook.com)
+- LinkedIn: [linkedin.com/in/matheus-zeitune](https://www.linkedin.com/in/matheus-zeitune)
+- Página pessoal: [mzet97.github.io/mzet97](https://mzet97.github.io/mzet97/)
